@@ -1,0 +1,26 @@
+{
+  "name": "wpe-video-bg",
+  "displayName": "Wallpaper Engine Sync",
+  "version": "1.0.0",
+  "description": "将 Wallpaper Engine 动态壁纸（60fps 视频 / 网页 / 场景）同步导入 Antigravity 内部背景层，0 桌面图标、100% 实心窗口、保留桌面单源原声音效，与 agy-beautify 和谐共存。",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "airship",
+    "url": "https://github.com/baixiaohuo413-eng"
+  },
+  "homepage": "https://github.com/baixiaohuo413-eng/wpe-video-bg",
+  "repository": "https://github.com/baixiaohuo413-eng/wpe-video-bg",
+  "license": "MIT",
+  "keywords": [
+    "wallpaper-engine",
+    "wallpaper",
+    "background",
+    "video",
+    "sidecar",
+    "windows"
+  ],
+  "suggestedPrompts": [
+    "打开 Wallpaper Engine Sync 控制面板调整遮罩和亮度",
+    "检查 Wallpaper Engine Sync 当前同步的壁纸与桌面音频规则状态"
+  ]
+}
